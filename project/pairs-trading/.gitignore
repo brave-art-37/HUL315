@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+data/raw/pairlab_bank_closes_*/
+data/processed/*
+figures/*
+results/runs/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!figures/.gitkeep
+!results/.gitkeep
